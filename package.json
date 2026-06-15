@@ -1,0 +1,12 @@
+{
+  "name": "cvz-dev-tools",
+  "version": "1.0.0",
+  "description": "Marketplace cvz / plugin dev-tools para Claude Code. Caja de herramientas de desarrollo de Carlos Villuendas Zambrana.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "author": "Carlos Villuendas Zambrana"
+}

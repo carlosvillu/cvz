@@ -1,0 +1,25 @@
+name: test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      # Validación estructural del marketplace y plugin (fail-fast).
+      - name: Validar manifiestos del plugin
+        run: npx --yes @anthropic-ai/claude-code plugin validate .
+
+      # Smoke test de manifests (cero dependencias, node:test nativo).
+      - name: Smoke test
+        run: npm test

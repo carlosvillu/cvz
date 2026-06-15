@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "cvz",
+  "description": "Marketplace personal de Carlos Villuendas Zambrana con herramientas para Claude Code.",
+  "owner": {
+    "name": "Carlos Villuendas Zambrana",
+    "url": "https://github.com/carlosvillu"
+  },
+  "plugins": [
+    {
+      "name": "dev-tools",
+      "source": "./",
+      "description": "Caja de herramientas de desarrollo para Claude Code: skills, agentes, comandos y hooks de propósito amplio. Incluye handoff (captura el estado de la sesión para continuar en un contexto fresco) y crecerá con más herramientas.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "category": "developer-tools"
+    }
+  ]
+}
